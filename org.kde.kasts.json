@@ -102,10 +102,6 @@
           }
         },
         {
-          "type": "patch",
-          "path": "0001-force-breeze-icons.patch"
-        },
-        {
           "type": "file",
           "path": "run_kasts.sh"
         }
