@@ -64,8 +64,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/frankosterfeld/qtkeychain/archive/0.17.0.tar.gz",
-          "sha256": "3b85c3929034b0a99da777130c34d99f006fcd3a9d56564159399a33fee0e504",
+          "url": "https://github.com/frankosterfeld/qtkeychain/archive/0.18.0.tar.gz",
+          "sha256": "837af59f2b950760a73eff81ccae817f7d3051183b447438dc610bb984a41691",
           "x-checker-data": {
             "type": "anitya",
             "project-id": 381807,
@@ -91,8 +91,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://download.kde.org/stable/release-service/26.08.3/src/kasts-26.08.3.tar.xz",
-          "sha256": "b0ccdadaa78f5a250b3ca8c257986e618b123a8b6a489ec2526dca7dc88457fb",
+          "url": "https://download.kde.org/stable/release-service/26.12.0/src/kasts-26.12.0.tar.xz",
+          "sha256": "728561b06a5f1126bdd71aae78e6e3cf09392a30a426dfaf68822ccafb343c2c",
           "x-checker-data": {
             "type": "anitya",
             "project-id": 8763,
